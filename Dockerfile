@@ -1,4 +1,4 @@
-FROM node:alpine3.22
+FROM public.ecr.aws/docker/library/node:alpine3.22
 
 WORKDIR /tmp
 
